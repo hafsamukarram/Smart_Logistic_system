@@ -1,0 +1,6 @@
+id,capacity,type,status,assignedOrderId
+V-101,15,Cargo Bike,0,
+V-102,300,Delivery Van,1,ORD-002
+V-103,1000,Heavy Truck,0,
+avv-573,20,van,0,
+cy0488,100,truck,0,
